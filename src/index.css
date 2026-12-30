@@ -1,5 +1,97 @@
 @import 'tailwindcss';
 
+/* Styles that only apply to Burmese text, e.g. burmese:text-xl */
+@custom-variant burmese (&:lang(my));
+
 @theme {
-  --font-sans: 'Noto Sans Myanmar', ui-sans-serif, system-ui, sans-serif;
+  /* Lexend has no Burmese glyphs, so Burmese falls through to Noto Sans Myanmar. */
+  --font-sans: 'Lexend', 'Noto Sans Myanmar', ui-sans-serif, system-ui, sans-serif;
+
+  /* Let text sizes inherit line-height, so Burmese keeps its taller lines. */
+  --text-sm--line-height: initial;
+  --text-base--line-height: initial;
+  --text-lg--line-height: initial;
+  --text-xl--line-height: initial;
+  --text-2xl--line-height: initial;
+
+  --color-yellow: #ffc629;
+  --color-green: #10392f;
+  --color-pale: #e8f0ec;
+  --color-blush: #f3c5b9;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background: white;
+    color: var(--color-green);
+    line-height: 1.6;
+  }
+
+  h1,
+  h2 {
+    font-weight: 600;
+    line-height: 1.12;
+  }
+
+  /* Room for stacked characters. */
+  :lang(my) {
+    line-height: 1.9;
+    overflow-wrap: break-word;
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--color-green);
+    outline-offset: 3px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+}
+
+@layer components {
+  .container-page {
+    width: 100%;
+    max-width: 90rem;
+    margin-inline: auto;
+    padding-inline: 1.25rem;
+
+    @media (width >= 48rem) {
+      padding-inline: 3rem;
+    }
+  }
+
+  .section-title {
+    font-size: clamp(1.875rem, 3.4vw, 3rem);
+
+    &:lang(my) {
+      font-size: clamp(1.5rem, 2.9vw, 2.625rem);
+    }
+  }
+
+  .pill-button {
+    display: inline-block;
+    cursor: pointer;
+    border-radius: 9999px;
+    background: var(--color-green);
+    padding: 0.9rem 2.1rem;
+    color: white;
+    font-size: 1.125rem;
+    font-weight: 600;
+    transition: background-color 150ms;
+
+    &:hover {
+      background: #1b5145;
+    }
+
+    &:lang(my) {
+      padding-block: 0.65rem;
+    }
+  }
 }

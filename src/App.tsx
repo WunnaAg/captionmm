@@ -1,54 +1,33 @@
-import { useState } from 'react'
+import { Demo } from './components/Demo'
+import { EditExample } from './components/EditExample'
+import { Faq } from './components/Faq'
+import { Footer } from './components/Footer'
+import { Header } from './components/Header'
+import { Hero } from './components/Hero'
+import { HowItWorks } from './components/HowItWorks'
+import { Upload } from './components/Upload'
+import { content } from './content'
+import { useLanguage } from './useLanguage'
 
 export default function App() {
-  const [result, setResult] = useState('')
-  const [error, setError] = useState('')
-  const [loading, setLoading] = useState(false)
+  const [language, setLanguage] = useLanguage()
 
-  async function checkServer() {
-    setLoading(true)
-    setResult('')
-    setError('')
-
-    try {
-      const response = await fetch('/api/health')
-
-      if (!response.ok) {
-        throw new Error(`Server responded with status ${response.status}`)
-      }
-
-      const data: unknown = await response.json()
-
-      setResult(JSON.stringify(data, null, 2))
-    } catch (err) {
-      setError(err instanceof Error ? err.message : 'Request failed')
-    } finally {
-      setLoading(false)
-    }
-  }
+  const text = content[language]
 
   return (
-    <main className="mx-auto flex min-h-screen max-w-xl flex-col items-center justify-center gap-6 p-6">
-      <h1 className="text-4xl font-bold">CaptionMM</h1>
+    <>
+      <Header text={text.header} language={language} onLanguageChange={setLanguage} />
 
-      <button
-        type="button"
-        onClick={checkServer}
-        disabled={loading}
-        className="cursor-pointer rounded-lg bg-blue-600 px-5 py-2.5 text-white hover:bg-blue-700 disabled:cursor-default disabled:opacity-60"
-      >
-        {loading ? 'Checking...' : 'Check server'}
-      </button>
+      <main>
+        <Hero text={text.hero} />
+        <Demo text={text.demo} />
+        <HowItWorks text={text.steps} />
+        <EditExample text={text.edit} />
+        <Faq text={text.faq} />
+        <Upload text={text.upload} />
+      </main>
 
-      {result && (
-        <pre className="w-full overflow-x-auto rounded-lg bg-gray-100 p-4 text-sm">{result}</pre>
-      )}
-
-      {error && (
-        <p role="alert" className="text-red-600">
-          {error}
-        </p>
-      )}
-    </main>
+      <Footer text={text.footer} />
+    </>
   )
 }
