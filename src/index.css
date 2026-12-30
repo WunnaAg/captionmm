@@ -18,6 +18,8 @@
   --color-green: #10392f;
   --color-pale: #e8f0ec;
   --color-blush: #f3c5b9;
+  --color-sky: #9bdcff;
+  --color-night: #0a2620;
 }
 
 @layer base {
@@ -46,6 +48,10 @@
   :focus-visible {
     outline: 3px solid var(--color-green);
     outline-offset: 3px;
+  }
+
+  .on-dark :focus-visible {
+    outline-color: white;
   }
 
   @media (prefers-reduced-motion: reduce) {

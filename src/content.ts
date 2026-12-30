@@ -1,3 +1,4 @@
+import type { CaptionBackground, CaptionColour, CaptionSize } from './captions'
 import { keepPhrases } from './keepPhrases'
 
 export type Language = 'my' | 'en'
@@ -19,11 +20,19 @@ export type Content = {
   demo: {
     label: string
     note: string
+    captionAt: string
+    play: string
+    pause: string
+    position: string
+    chooseVideo: string
+    videoNote: string
+    videoError: string
     size: string
-    sizes: string[]
+    sizes: Record<CaptionSize, string>
     colour: string
+    colours: Record<CaptionColour, string>
     background: string
-    backgrounds: string[]
+    backgrounds: Record<CaptionBackground, string>
   }
   steps: {
     title: string
@@ -63,13 +72,6 @@ export const languageNames: Record<Language, string> = {
 
 export const stepNumbers = ['၁', '၂', '၃', '၄']
 
-export const sampleCaptions = [
-  { time: '0:00', text: 'မင်္ဂလာပါ။ ဒီနေ့ လက်ဖက်ရည် ဖျော်ကြမယ်။' },
-  { time: '0:04', text: 'ရေကို အရင် ဆူအောင် တည်ပါ။' },
-  { time: '0:08', text: 'ပြီးရင် လက်ဖက်ခြောက် ထည့်ပါ။' },
-  { time: '0:12', text: 'နောက်ဆုံးမှာ နို့ဆီ ထည့်ပြီး မွှေပါ။' },
-]
-
 export const editExample: { before: TextPart[]; after: TextPart[] } = {
   before: [
     { text: 'ဒီနေ့ ' },
@@ -95,19 +97,27 @@ const my: Content = {
   },
 
   hero: {
-    title: 'သင့်ဗီဒီယိုအတွက် မြန်မာစာတန်းထိုး',
+    title: 'သင့်ဗီဒီယိုအတွက်\nမြန်မာစာတန်းထိုး',
     text: 'မြန်မာလို ပြောထားတဲ့ ဗီဒီယို တိုတိုကို တင်လိုက်ပါ။ CaptionMM က စာတန်းထိုး ရေးပေးပါမယ်။ ပြီးရင် စာကို ပြင်ပြီး ပုံစံကို ရွေးပါ။ အကောင့် ဖွင့်စရာ မလိုပါ။',
     button: 'ဗီဒီယို တင်ကြည့်ပါ',
   },
 
   demo: {
     label: 'စာတန်းထိုး နမူနာ',
-    note: 'စာတန်းထိုး ပြင်တဲ့ နေရာရဲ့ နမူနာပုံစံ ဖြစ်ပါတယ်။',
+    note: 'စာကြောင်း ဒါမှမဟုတ် ပုံစံကို ပြောင်းကြည့်ပါ။ ဗီဒီယိုပေါ်က စာတန်းထိုး ချက်ချင်း ပြောင်းသွားပါမယ်။',
+    captionAt: 'စာတန်းထိုး',
+    play: 'ဖွင့်ပါ',
+    pause: 'ခဏရပ်ပါ',
+    position: 'ဗီဒီယို အချိန်',
+    chooseVideo: 'စမ်းဖို့ ဗီဒီယို ရွေးပါ',
+    videoNote: 'ဗီဒီယိုကို ဘယ်ကိုမှ မပို့ပါ။',
+    videoError: 'ဒီဖိုင်ကို ဖွင့်လို့ မရပါ။ MP4 ဗီဒီယိုနဲ့ စမ်းကြည့်ပါ။',
     size: 'အရွယ်',
-    sizes: ['သေး', 'လတ်', 'ကြီး'],
+    sizes: { small: 'သေး', medium: 'လတ်', large: 'ကြီး' },
     colour: 'အရောင်',
+    colours: { yellow: 'အဝါ', white: 'အဖြူ', blue: 'အပြာ' },
     background: 'နောက်ခံ',
-    backgrounds: ['ပါ', 'မပါ'],
+    backgrounds: { box: 'ပါ', none: 'မပါ' },
   },
 
   steps: {
@@ -199,12 +209,20 @@ const en: Content = {
 
   demo: {
     label: 'Sample captions',
-    note: 'A preview of the caption editor.',
+    note: 'Change a line or the style, and the caption on the video updates.',
+    captionAt: 'Caption at',
+    play: 'Play',
+    pause: 'Pause',
+    position: 'Video position',
+    chooseVideo: 'Choose a test video',
+    videoNote: 'The video stays on your computer.',
+    videoError: "This file can't be played. Try an MP4 video.",
     size: 'Size',
-    sizes: ['S', 'M', 'L'],
+    sizes: { small: 'S', medium: 'M', large: 'L' },
     colour: 'Colour',
+    colours: { yellow: 'Yellow', white: 'White', blue: 'Blue' },
     background: 'Background',
-    backgrounds: ['Box', 'None'],
+    backgrounds: { box: 'Box', none: 'None' },
   },
 
   steps: {
