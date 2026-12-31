@@ -1,8 +1,7 @@
-import { formatTime } from '../../captions'
-import type { Content } from '../../content'
+import { formatTime } from '../captions'
 
 type Props = {
-  text: Content
+  labels: { play: string; pause: string; seek: string }
   time: number
   duration: number
   playing: boolean
@@ -12,7 +11,7 @@ type Props = {
 }
 
 export function PlayerControls({
-  text,
+  labels,
   time,
   duration,
   playing,
@@ -21,13 +20,13 @@ export function PlayerControls({
   onScrubStart,
 }: Props) {
   const timeLabel = `${formatTime(time)} / ${formatTime(duration)}`
-  const progress = `${(time / duration) * 100}%`
+  const progress = `${duration ? Math.min(time / duration, 1) * 100 : 0}%`
 
   return (
     <div className="mt-3 flex items-center gap-4">
       <button
         type="button"
-        aria-label={playing ? text.pause : text.play}
+        aria-label={playing ? labels.pause : labels.play}
         onClick={onTogglePlay}
         className="grid size-12 shrink-0 cursor-pointer place-items-center rounded-full bg-white hover:bg-pale lg:size-14"
       >
@@ -53,9 +52,9 @@ export function PlayerControls({
           type="range"
           min={0}
           max={duration}
-          step={0.5}
+          step="any"
           value={time}
-          aria-label={text.seekLabel}
+          aria-label={labels.seek}
           aria-valuetext={timeLabel}
           onPointerDown={onScrubStart}
           onChange={(event) => onSeek(event.target.valueAsNumber)}

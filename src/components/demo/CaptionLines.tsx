@@ -1,4 +1,5 @@
 import { formatTime, type Caption } from '../../captions'
+import { keepPhrases } from '../../keepPhrases'
 
 type Props = {
   captions: Caption[]
@@ -23,7 +24,7 @@ export function CaptionLines({ captions, activeIndex, onSeek }: Props) {
               }`}
             >
               <span className="w-9 shrink-0 text-sm font-semibold">{formatTime(caption.start)}</span>
-              <span className="min-w-0">{caption.text}</span>
+              <span className="min-w-0">{keepPhrases(caption.text)}</span>
             </button>
           </li>
         )

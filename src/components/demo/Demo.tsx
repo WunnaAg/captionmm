@@ -1,7 +1,7 @@
 import { sampleCaptions, type Content } from '../../content'
 import { useSamplePlayer } from '../../useSamplePlayer'
+import { PlayerControls } from '../PlayerControls'
 import { CaptionLines } from './CaptionLines'
-import { PlayerControls } from './PlayerControls'
 import { SampleVideo } from './SampleVideo'
 
 type Props = {
@@ -26,7 +26,7 @@ export function Demo({ text }: Props) {
             <SampleVideo caption={sampleCaptions[activeIndex]} />
 
             <PlayerControls
-              text={text}
+              labels={{ play: text.play, pause: text.pause, seek: text.seekLabel }}
               time={player.time}
               duration={duration}
               playing={player.playing}

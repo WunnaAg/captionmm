@@ -32,6 +32,8 @@
   --color-muted: var(--brand-mutedText);
   --color-white: var(--brand-white);
   --color-blush: #f3c5b9;
+  --color-cream: #fef7e0;
+  --color-night: #0c2a22;
 }
 
 @layer base {
@@ -118,6 +120,29 @@
 
     &:lang(my) {
       padding-block: 0.65rem;
+    }
+  }
+
+  /* Smaller buttons in the editor's top row */
+  .action-button {
+    min-height: 3rem;
+    cursor: pointer;
+    border: 2px solid var(--brand-deepGreen);
+    border-radius: 9999px;
+    padding: 0.25rem 1.35rem;
+    font-weight: 600;
+
+    &:hover {
+      background: var(--brand-paleGreen);
+    }
+  }
+
+  .action-button-filled {
+    background: var(--brand-deepGreen);
+    color: var(--brand-white);
+
+    &:hover {
+      background: var(--brand-panelGreen);
     }
   }
 }
