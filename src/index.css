@@ -36,6 +36,68 @@
   --color-night: #0c2a22;
 }
 
+/* Caption entrances. The names match the Entrance type in captionStyle.ts. */
+@keyframes caption-entrance-fade {
+  from {
+    opacity: 0;
+  }
+}
+
+@keyframes caption-entrance-pop {
+  from {
+    opacity: 0;
+    transform: scale(0.6);
+  }
+
+  70% {
+    opacity: 1;
+    transform: scale(1.08);
+  }
+}
+
+@keyframes caption-entrance-slide {
+  from {
+    opacity: 0;
+    transform: translateY(70%);
+  }
+}
+
+/* The negative edges leave room for the outline and shadow. */
+@keyframes caption-entrance-type {
+  from {
+    clip-path: inset(-50% 100% -50% -5%);
+    animation-timing-function: linear;
+  }
+
+  to {
+    clip-path: inset(-50% -5% -50% -5%);
+  }
+}
+
+@keyframes caption-entrance-bounce {
+  from {
+    opacity: 0;
+    transform: translateY(-90%);
+  }
+
+  45% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  65% {
+    transform: translateY(-28%);
+  }
+
+  82% {
+    transform: translateY(0);
+  }
+
+  92% {
+    transform: translateY(-8%);
+  }
+}
+
 @layer base {
   body {
     background: var(--brand-white);
