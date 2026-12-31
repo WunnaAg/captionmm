@@ -2,8 +2,6 @@
 
 CaptionMM turns Burmese speech in videos into editable Burmese captions.
 
-![The CaptionMM landing page, with a sample video and its Burmese captions](docs/landing-page.png)
-
 ## Status
 
 CaptionMM is in development. You can choose a video and try the full caption editor, but the captions are samples for now.
