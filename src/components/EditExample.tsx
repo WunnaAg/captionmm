@@ -1,27 +1,35 @@
-import { editExample, type Content, type TextPart } from '../content'
+import type { Content } from '../content'
 
 type Props = {
-  text: Content['edit']
+  text: Content
 }
 
 export function EditExample({ text }: Props) {
+  const { before, after, changedBefore, changedAfter } = text.editExample
+
   return (
     <section className="bg-pale">
       <div className="container-page grid items-center gap-10 py-16 lg:grid-cols-[38fr_55fr] lg:gap-[7%] lg:py-24">
         <div>
-          <h2 className="section-title">{text.title}</h2>
+          <h2 className="section-title">{text.edith}</h2>
 
-          <p className="mt-4 text-lg burmese:text-base">{text.text}</p>
+          <p className="mt-4 text-lg burmese:text-base">{text.editp}</p>
         </div>
 
-        <div>
-          <ExampleLine label={text.beforeLabel} parts={editExample.before} markClass="bg-blush" />
+        <div className="space-y-6">
+          <ExampleLine
+            label={text.draft}
+            sentence={before}
+            changedWords={changedBefore}
+            markClass="bg-blush"
+          />
 
-          <div className="mt-6">
-            <ExampleLine label={text.afterLabel} parts={editExample.after} markClass="bg-yellow" />
-          </div>
-
-          <p className="mt-6 text-sm text-green/85">{text.note}</p>
+          <ExampleLine
+            label={text.fixed}
+            sentence={after}
+            changedWords={changedAfter}
+            markClass="bg-yellow"
+          />
         </div>
       </div>
     </section>
@@ -30,23 +38,27 @@ export function EditExample({ text }: Props) {
 
 type ExampleLineProps = {
   label: string
-  parts: TextPart[]
+  sentence: string
+  changedWords: string[]
   markClass: string
 }
 
-function ExampleLine({ label, parts, markClass }: ExampleLineProps) {
+function ExampleLine({ label, sentence, changedWords, markClass }: ExampleLineProps) {
+  // The capturing group keeps the changed words in the result.
+  const parts = sentence.split(new RegExp(`(${changedWords.join('|')})`))
+
   return (
     <div>
-      <p>{label}</p>
+      <p className="text-muted">{label}</p>
 
-      <p lang="my" className="mt-1 text-[clamp(1.375rem,3.6vw,2.625rem)] font-semibold">
+      <p lang="my" className="mt-1 text-[clamp(1.375rem,3.6vw,2.625rem)]">
         {parts.map((part, index) =>
-          part.changed ? (
+          changedWords.includes(part) ? (
             <mark key={index} className={`rounded-md px-1 py-[0.2em] text-green ${markClass}`}>
-              {part.text}
+              {part}
             </mark>
           ) : (
-            <span key={index}>{part.text}</span>
+            <span key={index}>{part}</span>
           ),
         )}
       </p>

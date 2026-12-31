@@ -14,22 +14,30 @@
   --text-xl--line-height: initial;
   --text-2xl--line-height: initial;
 
-  --color-yellow: #ffc629;
-  --color-green: #10392f;
-  --color-pale: #e8f0ec;
+  --animate-caption-fade: caption-fade 0.4s ease-out;
+
+  @keyframes caption-fade {
+    from {
+      opacity: 0;
+    }
+  }
+}
+
+/* Brand colours come from captionmm-landing-content.json (set in main.tsx). */
+@theme inline {
+  --color-yellow: var(--brand-yellow);
+  --color-green: var(--brand-deepGreen);
+  --color-panel: var(--brand-panelGreen);
+  --color-pale: var(--brand-paleGreen);
+  --color-muted: var(--brand-mutedText);
+  --color-white: var(--brand-white);
   --color-blush: #f3c5b9;
-  --color-sky: #9bdcff;
-  --color-night: #0a2620;
 }
 
 @layer base {
-  html {
-    scroll-behavior: smooth;
-  }
-
   body {
-    background: white;
-    color: var(--color-green);
+    background: var(--brand-white);
+    color: var(--brand-deepGreen);
     line-height: 1.6;
   }
 
@@ -45,19 +53,17 @@
     overflow-wrap: break-word;
   }
 
+  :is(h1, h2):lang(my) {
+    line-height: 1.45;
+  }
+
   :focus-visible {
-    outline: 3px solid var(--color-green);
+    outline: 3px solid var(--brand-deepGreen);
     outline-offset: 3px;
   }
 
   .on-dark :focus-visible {
-    outline-color: white;
-  }
-
-  @media (prefers-reduced-motion: reduce) {
-    html {
-      scroll-behavior: auto;
-    }
+    outline-color: var(--brand-white);
   }
 }
 
@@ -74,6 +80,7 @@
   }
 
   .section-title {
+    text-wrap: balance;
     font-size: clamp(1.875rem, 3.4vw, 3rem);
 
     &:lang(my) {
@@ -81,19 +88,32 @@
     }
   }
 
+  .text-link {
+    display: inline-flex;
+    min-height: 2.75rem;
+    align-items: center;
+    border-radius: 0.125rem;
+    text-decoration: underline;
+    text-underline-offset: 0.3em;
+
+    &:hover {
+      text-decoration-thickness: 2px;
+    }
+  }
+
   .pill-button {
     display: inline-block;
     cursor: pointer;
     border-radius: 9999px;
-    background: var(--color-green);
+    background: var(--brand-deepGreen);
     padding: 0.9rem 2.1rem;
-    color: white;
+    color: var(--brand-white);
     font-size: 1.125rem;
     font-weight: 600;
     transition: background-color 150ms;
 
     &:hover {
-      background: #1b5145;
+      background: var(--brand-panelGreen);
     }
 
     &:lang(my) {

@@ -1,0 +1,188 @@
+{
+  "my": {
+    "langnav": "ဘာသာစကား",
+    "h1": "သင့်ဗီဒီယိုအတွက် မြန်မာစာတန်းထိုး",
+    "sub": "မြန်မာလို ပြောထားတဲ့ ဗီဒီယို တိုတိုကို တင်လိုက်ပါ။ CaptionMM က စာတန်းထိုး ရေးပေးပါမယ်။ ပြီးရင် စာကို ပြင်ပြီး ပုံစံကို ရွေးပါ။ အကောင့် ဖွင့်စရာ မလိုပါ။",
+    "cta": "ဗီဒီယို တင်ကြည့်ပါ",
+    "demo": "စာတန်းထိုး ပြင်ဆင်ပုံ နမူနာ",
+    "howh": "အဆင့် ၄ ဆင့်နဲ့ စာတန်းထိုး ရပါမယ်",
+    "steps": [
+      {
+        "title": "ဗီဒီယို တိုတို တင်ပါ",
+        "text": "မြန်မာလို ပြောထားတဲ့ ၆၀ စက္ကန့်အထိ ဗီဒီယိုကို ရွေးပါ။"
+      },
+      {
+        "title": "မြန်မာစာတန်းထိုး ရယူပါ",
+        "text": "ဗီဒီယိုထဲက စကားသံကို မြန်မာစာနဲ့ ရေးပေးပါမယ်။"
+      },
+      {
+        "title": "ပြင်ပြီး ပုံစံ ရွေးပါ",
+        "text": "စာကြောင်းတွေကို ပြင်၊ ပုံစံ ရွေးပြီး လိုချင်တဲ့ နေရာကို ဆွဲရွှေ့ပါ။"
+      },
+      {
+        "title": "ဒေါင်းလုဒ်လုပ်ပါ",
+        "text": "စာတန်းထိုးပါတဲ့ ဗီဒီယို ဒါမှမဟုတ် စာတန်းထိုးဖိုင်ကို ယူပါ။"
+      }
+    ],
+    "edith": "စာကြောင်းတိုင်းကို ကိုယ်တိုင် ပြင်နိုင်ပါတယ်",
+    "editp": "မြန်မာစာမှာ အသံတူပေမဲ့ စာလုံးပေါင်း မတူတဲ့ စကားလုံးတွေ ရှိပါတယ်။ ဒါကြောင့် အလိုအလျောက် ထွက်လာတဲ့ စာကို ပြန်စစ်ဖို့ လိုပါတယ်။ စာလုံးပေါင်း၊ နာမည်နဲ့ အသုံးအနှုန်းတွေကို ဒေါင်းလုဒ်မလုပ်ခင် ပြင်ပါ။",
+    "draft": "အလိုအလျောက် ထွက်လာတဲ့ စာတန်း",
+    "fixed": "ပြင်ပြီးသား စာတန်း",
+    "faqh": "မေးလေ့ရှိတဲ့ မေးခွန်းများ",
+    "faq": [
+      {
+        "q": "အကောင့် ဖွင့်ဖို့ လိုလား။",
+        "a": "မလိုပါဘူး။ ဗီဒီယို တင်ပြီး ချက်ချင်း သုံးနိုင်ပါတယ်။"
+      },
+      {
+        "q": "ဗီဒီယို ဘယ်လောက် ရှည်လို့ ရလဲ။",
+        "a": "၆၀ စက္ကန့်နဲ့ ၂၅ MB အထိ ရပါတယ်။"
+      },
+      {
+        "q": "ဗီဒီယို ဘယ်နှစ်ခု တင်လို့ ရလဲ။",
+        "a": "တစ်ရက်ကို ၃ ခု တင်နိုင်ပါတယ်။"
+      },
+      {
+        "q": "စာတန်းထိုး ပုံစံကို ပြောင်းလို့ ရလား။",
+        "a": "ရပါတယ်။ စာလုံး အရွယ်အစား၊ အရောင်၊ အနားသတ်မျဉ်း၊ နောက်ခံ၊ အရိပ်နဲ့ လှုပ်ရှားမှုကို ပြောင်းနိုင်ပြီး ဗီဒီယိုပေါ်မှာ ကြိုက်တဲ့နေရာကို ဆွဲရွှေ့နိုင်ပါတယ်။"
+      },
+      {
+        "q": "ဘာတွေ ဒေါင်းလုဒ်လုပ်လို့ ရလဲ။",
+        "a": "စာတန်းထိုးပါတဲ့ ဗီဒီယို (MP4) ဒါမှမဟုတ် စာတန်းထိုးဖိုင် ([CAPTION FORMAT]) ကို ရပါမယ်။"
+      },
+      {
+        "q": "ဗီဒီယို ကျန်သေးပေမဲ့ ဘာလို့ တင်လို့ မရတာလဲ။",
+        "a": "CaptionMM မှာ လူတိုင်းအတွက် စုစုပေါင်း တစ်ရက်ကို ဗီဒီယို ၅၀ ခုလောက် တင်လို့ ရပါတယ်။ အဲဒါ ပြည့်သွားရင် မနက်ဖြန်အထိ တင်လို့ မရပါဘူး။"
+      }
+    ],
+    "uph": "သင့်ဗီဒီယိုနဲ့ စမ်းကြည့်ပါ",
+    "upp": "ဒေါင်းလုဒ်မလုပ်ခင် စာတန်းထိုးကို အရင် စစ်နိုင်ပါတယ်။",
+    "sample": "ဗီဒီယို မရှိဘူးလား။ အပေါ်က နမူနာကို စမ်းကြည့်ပါ",
+    "limits": "၆၀ စက္ကန့်နဲ့ ၂၅ MB အထိ",
+    "credit": "Wunna Aung ရဲ့ portfolio ပရောဂျက်",
+    "play": "နမူနာ ဖွင့်ရန်",
+    "pause": "ခဏရပ်ရန်",
+    "demoPanelTitle": "ဒီနမူနာထဲမှာ",
+    "seekLabel": "ဗီဒီယို အချိန်",
+    "editExample": {
+      "before": "ဒီနေ့ လက်ဖတ်ရည် ဖြော်ကြမယ်။",
+      "after": "ဒီနေ့ လက်ဖက်ရည် ဖျော်ကြမယ်။",
+      "changedBefore": [
+        "လက်ဖတ်ရည်",
+        "ဖြော်"
+      ],
+      "changedAfter": [
+        "လက်ဖက်ရည်",
+        "ဖျော်"
+      ]
+    }
+  },
+  "en": {
+    "langnav": "Language",
+    "h1": "Burmese captions for your videos",
+    "sub": "Upload a short video with Burmese speech. CaptionMM writes the captions, then you correct them and choose how they look. No sign-up needed.",
+    "cta": "Upload a video",
+    "demo": "Caption editor example",
+    "howh": "From video to captions in four steps",
+    "steps": [
+      {
+        "title": "Upload a short video",
+        "text": "Choose a video with Burmese speech, up to 60 seconds long."
+      },
+      {
+        "title": "Get Burmese captions",
+        "text": "The tool listens to the speech and writes it out in Burmese script."
+      },
+      {
+        "title": "Edit and style",
+        "text": "Correct any line, style it and drag it where you want."
+      },
+      {
+        "title": "Download",
+        "text": "Save the video with captions on it, or the caption file."
+      }
+    ],
+    "edith": "You have the last word on every line",
+    "editp": "Burmese words that sound alike can be spelled differently, so automatic captions need a reader. Fix the spelling, names and wording before you download.",
+    "draft": "Generated caption",
+    "fixed": "After your edit",
+    "faqh": "Questions",
+    "faq": [
+      {
+        "q": "Do I need an account?",
+        "a": "No. Upload a video and start."
+      },
+      {
+        "q": "How long can my video be?",
+        "a": "Up to 60 seconds and 25 MB."
+      },
+      {
+        "q": "How many videos can I caption?",
+        "a": "3 a day."
+      },
+      {
+        "q": "Can I change how the captions look?",
+        "a": "Yes. You can change the size, colour, outline, background, shadow and animation, and drag the caption anywhere on the video."
+      },
+      {
+        "q": "What can I download?",
+        "a": "The video with captions on it (MP4), or the caption file ([CAPTION FORMAT])."
+      },
+      {
+        "q": "Why can’t I upload when I still have videos left?",
+        "a": "CaptionMM allows about 50 videos a day for everyone together. When that’s reached, uploads pause until tomorrow."
+      }
+    ],
+    "uph": "Try it with one of your videos",
+    "upp": "You review the captions before you download anything.",
+    "sample": "No video to hand? Try the sample above",
+    "limits": "Up to 60 seconds and 25 MB",
+    "credit": "A portfolio project by Wunna Aung",
+    "play": "Play example",
+    "pause": "Pause example",
+    "demoPanelTitle": "In this sample",
+    "seekLabel": "Video position",
+    "editExample": {
+      "before": "ဒီနေ့ လက်ဖတ်ရည် ဖြော်ကြမယ်။",
+      "after": "ဒီနေ့ လက်ဖက်ရည် ဖျော်ကြမယ်။",
+      "changedBefore": [
+        "လက်ဖတ်ရည်",
+        "ဖြော်"
+      ],
+      "changedAfter": [
+        "လက်ဖက်ရည်",
+        "ဖျော်"
+      ]
+    }
+  },
+  "sampleCaptions": [
+    {
+      "start": 0,
+      "end": 4,
+      "text": "မင်္ဂလာပါ။ ဒီနေ့ လက်ဖက်ရည် ဖျော်ကြမယ်။"
+    },
+    {
+      "start": 4,
+      "end": 8,
+      "text": "ရေကို အရင် ဆူအောင် တည်ပါ။"
+    },
+    {
+      "start": 8,
+      "end": 12,
+      "text": "ပြီးရင် လက်ဖက်ခြောက် ထည့်ပါ။"
+    },
+    {
+      "start": 12,
+      "end": 16,
+      "text": "နောက်ဆုံးမှာ နို့ဆီ ထည့်ပြီး မွှေပါ။"
+    }
+  ],
+  "colors": {
+    "yellow": "#FFC629",
+    "deepGreen": "#10392F",
+    "paleGreen": "#E8F0EC",
+    "panelGreen": "#164637",
+    "mutedText": "#3D5A52",
+    "white": "#FFFFFF"
+  }
+}

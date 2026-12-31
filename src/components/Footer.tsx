@@ -1,7 +1,7 @@
 import type { Content } from '../content'
 
 type Props = {
-  text: Content['footer']
+  text: Content
 }
 
 export function Footer({ text }: Props) {
@@ -13,7 +13,7 @@ export function Footer({ text }: Props) {
 
       <a
         href="https://github.com/WunnaAg"
-        className="self-start rounded-sm underline underline-offset-4 hover:decoration-2 sm:self-auto"
+        className="text-link self-start sm:self-auto"
       >
         GitHub
       </a>

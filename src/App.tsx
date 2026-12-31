@@ -1,33 +1,31 @@
-import { Demo } from './components/Demo'
-import { EditExample } from './components/EditExample'
-import { Faq } from './components/Faq'
-import { Footer } from './components/Footer'
+import { Outlet, ScrollRestoration, useOutletContext } from 'react-router-dom'
+
 import { Header } from './components/Header'
-import { Hero } from './components/Hero'
-import { HowItWorks } from './components/HowItWorks'
-import { Upload } from './components/Upload'
-import { content } from './content'
+import { content, type Language } from './content'
 import { useLanguage } from './useLanguage'
+
+type PageContext = {
+  language: Language
+}
 
 export default function App() {
   const [language, setLanguage] = useLanguage()
 
-  const text = content[language]
-
   return (
     <>
-      <Header text={text.header} language={language} onLanguageChange={setLanguage} />
+      <Header
+        label={content[language].langnav}
+        language={language}
+        onLanguageChange={setLanguage}
+      />
 
-      <main>
-        <Hero text={text.hero} />
-        <Demo text={text.demo} />
-        <HowItWorks text={text.steps} />
-        <EditExample text={text.edit} />
-        <Faq text={text.faq} />
-        <Upload text={text.upload} />
-      </main>
+      <Outlet context={{ language } satisfies PageContext} />
 
-      <Footer text={text.footer} />
+      <ScrollRestoration />
     </>
   )
+}
+
+export function usePageLanguage() {
+  return useOutletContext<PageContext>().language
 }
