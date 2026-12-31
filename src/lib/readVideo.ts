@@ -1,4 +1,6 @@
-export const MAX_SECONDS = 60
+// The site says 60 seconds. Trimmed videos often run slightly over, so allow one more.
+export const MAX_SECONDS = 61
+
 export const MAX_BYTES = 25 * 1024 * 1024
 
 const READ_TIMEOUT = 15_000
