@@ -12,7 +12,8 @@ export function LandingPage() {
   const text = content[usePageLanguage()]
 
   return (
-    <>
+    // Clipped, so sections waiting to slide up don't make the page longer.
+    <div className="overflow-clip">
       <main>
         <Hero text={text} />
         <Demo text={text} />
@@ -23,6 +24,6 @@ export function LandingPage() {
       </main>
 
       <Footer text={text} />
-    </>
+    </div>
   )
 }

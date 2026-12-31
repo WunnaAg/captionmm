@@ -1,4 +1,5 @@
 import type { Content } from '../content'
+import { Reveal } from './Reveal'
 
 type Props = {
   text: Content
@@ -8,7 +9,7 @@ export function EditExample({ text }: Props) {
   const { before, after, changedBefore, changedAfter } = text.editExample
 
   return (
-    <section className="bg-pale">
+    <Reveal as="section" className="bg-pale">
       <div className="container-page grid items-center gap-10 py-16 lg:grid-cols-[38fr_55fr] lg:gap-[7%] lg:py-24">
         <div>
           <h2 className="section-title">{text.edith}</h2>
@@ -32,7 +33,7 @@ export function EditExample({ text }: Props) {
           />
         </div>
       </div>
-    </section>
+    </Reveal>
   )
 }
 

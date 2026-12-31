@@ -1,6 +1,7 @@
 import { sampleCaptions, type Content } from '../../content'
 import { useSamplePlayer } from '../../useSamplePlayer'
 import { PlayerControls } from '../PlayerControls'
+import { Reveal } from '../Reveal'
 import { CaptionLines } from './CaptionLines'
 import { SampleVideo } from './SampleVideo'
 
@@ -21,7 +22,7 @@ export function Demo({ text }: Props) {
       <div className="absolute inset-x-0 top-0 h-[74%] bg-yellow lg:h-[61%]" />
 
       <div className="container-page relative">
-        <div className="on-dark grid overflow-hidden rounded-3xl bg-green text-white lg:grid-cols-[57fr_43fr]">
+        <Reveal className="on-dark grid overflow-hidden rounded-3xl bg-green text-white lg:grid-cols-[57fr_43fr]">
           <div className="min-w-0 p-5">
             <SampleVideo caption={sampleCaptions[activeIndex]} />
 
@@ -45,7 +46,7 @@ export function Demo({ text }: Props) {
               onSeek={player.seek}
             />
           </div>
-        </div>
+        </Reveal>
       </div>
     </section>
   )
